@@ -1,34 +1,56 @@
-# Lab | BRRRGRRR
+# 🍔 Burger Builder
 
-Mama Jenny is the best cook you would ever met. She makes the most amazing burgers in her tiny diner across the street. Mama is extremely popular and has recently had the idea to take her business online. Unfortunately, she isn't the best at web development. Mama has heard of Kalvians and she thought you could do a great job. 
+**Stack it your way.**
 
-Help Mama create a website that'll attract more audience and help her make a living through it. Go to the `src/app.js` file and complete all the unfinished code to let her live here dream.
+Burger Builder is an interactive product customization and ordering application that allows users to create personalized burgers, visualize ingredient layers, calculate prices dynamically, and manage customized orders through an intuitive restaurant-style interface.
 
-## What should you do
-```
-Fork this repo
-Clone this repo
-And get started with the lab
-```
+[Explore Burger Builder](https://saloni-1919.github.io/Burger-Builder/)
 
-### Progression 1: LAYERS
+## Features
 
-As your first task, you've got to enable the different layers of the burger on the screen. Create a `render()` for each ingredient and make sure that it displays the selected layer.
+- **Interactive Burger Customization** — Build personalized burgers with a variety of buns, patties, cheeses, vegetables, and sauces.
+- **Live Visual Preview** — Watch ingredient layers update dynamically with smooth animations.
+- **Signature Burgers** — Choose from Classic Veggie, Cheese Lover, and Smoky Chicken presets.
+- **Ingredient Quantity Controls** — Customize individual ingredient portions.
+- **Dynamic Pricing** — View real-time price calculations in INR.
+- **Dietary Indicators** — Automatically distinguish vegetarian and non-vegetarian combinations.
+- **Shopping Cart** — Add, edit, remove, and manage multiple customized burgers.
+- **Order Confirmation** — Generate simulated order confirmations with itemized receipts.
+- **Responsive Design** — Optimized for desktop, tablet, and mobile devices.
+- **Original Illustrations** — Custom-designed burger and ingredient graphics.
 
-### Progression 2: LAYER THEM UP
+## Technology Stack
 
-Setup `EventListeners`, so that we can add or remove different ingredients by clicking on the respective ingredient buttons. That's the whole point of it.
+| Technology | Purpose                                      |
+| ---------- | -------------------------------------------- |
+| HTML5      | Application structure                        |
+| CSS3       | Responsive styling and animations            |
+| JavaScript | Customization, pricing, and order management |
 
-### Challenge 1: IT GETS CHEESEY
+## How It Works
 
-Make the ingredient buttons pop up based on their current active state. This would help customers identify what ingredients they've selected and what's left out.
+1. Select a signature burger or create your own.
+2. Choose ingredients and adjust their quantities.
+3. View your customized burger and updated price.
+4. Add your creation to the shopping cart.
+5. Review and modify your order.
+6. Place a demo order and receive an itemized receipt.
 
-### Challenge 2: TAKE THE ORDER
+All orders are simulated. No actual transactions or payment information are required.
 
-Show the customer only the ingredients that they've selected on the chalk board.
+## Project Structure
 
-### Challenge 3: BILL TIME
+    Burger-Builder/
+    ├── index.html
+    ├── style.css
+    ├── app.js
+    ├── favicon.svg
+    └── README.md
 
-The customer has had a good time customizing their brrrgrrr. Time for them to pay. Use ingredient prices to calculate the cost of a brrrgrrr and display it to the customer.
+## Author
 
-Happy Coding ❤️
+**Saloni Nathani**
+
+- [GitHub](https://github.com/saloni-1919)
+- [LinkedIn](https://www.linkedin.com/in/saloninathani/)
+- [Portfolio](https://saloni-1919.github.io/saloni-portfolio/)

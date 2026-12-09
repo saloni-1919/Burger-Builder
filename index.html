@@ -1,0 +1,160 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Build your perfect burger with interactive ingredient customization, live pricing and a simulated ordering experience.">
+    <title>Burger Builder | Stack It Your Way</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <button class="brand" id="home">
+            <img src="favicon.svg" alt="">
+            <span>BURGER<span class="brand-accent">BUILDER.</span></span>
+        </button>
+
+        <span class="header-tag">FRESHLY STACKED. YOUR WAY.</span>
+
+        <button class="cart-button" id="open-cart">
+            Your Order <span id="cart-count">0</span>
+        </button>
+    </header>
+
+    <main>
+        <div class="intro">
+            <div>
+                <span class="eyebrow">THE CUSTOM BURGER BAR</span>
+                <h1>Stack it <em>your way.</em></h1>
+            </div>
+
+            <p>Pick your favorites. Build your masterpiece.</p>
+        </div>
+
+        <div class="builder">
+            <section class="preview">
+                <div class="preview-header">
+                    <span class="eyebrow">FRESH FROM THE GRILL</span>
+                    <span class="diet-badge" id="diet-badge">Vegetarian</span>
+                </div>
+
+                <div class="burger-stage">
+                    <div class="background-word">STACK.</div>
+
+                    <svg id="burger" viewBox="0 0 340 360"
+                         role="img" aria-label="Your customized burger">
+                    </svg>
+                </div>
+
+                <div class="preview-footer">
+                    <div>
+                        <h2 id="burger-name">Your Signature Burger</h2>
+                        <p id="layer-count">0 selected layers</p>
+                    </div>
+
+                    <button class="reset-button" id="reset">
+                        ↻ Reset
+                    </button>
+                </div>
+
+                <div class="presets">
+                    <button data-preset="classic">Classic Veggie</button>
+                    <button data-preset="cheesy">Cheese Lover</button>
+                    <button data-preset="smoky">Smoky Chicken</button>
+                </div>
+            </section>
+
+            <section class="customizer">
+                <div class="section-heading">
+                    <span class="eyebrow">MAKE IT YOURS</span>
+                    <h2>Choose your layers.</h2>
+                </div>
+
+                <nav class="tabs" aria-label="Ingredient categories">
+                    <button data-category="bun" class="active">Buns</button>
+                    <button data-category="patty">Patties</button>
+                    <button data-category="cheese">Cheese</button>
+                    <button data-category="vegetables">Veggies</button>
+                    <button data-category="sauces">Sauces</button>
+                </nav>
+
+                <div id="ingredient-list" class="ingredient-list"></div>
+
+                <div class="selection-summary">
+                    <h3>Your creation</h3>
+                    <div id="selected-items" class="selected-items"></div>
+                </div>
+
+                <div class="order-bar">
+                    <div>
+                        <span>BURGER TOTAL</span>
+                        <strong id="total">₹0</strong>
+                    </div>
+
+                    <button id="add-to-cart" class="primary">
+                        Add to Order <span>＋</span>
+                    </button>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <dialog id="cart-dialog">
+        <div class="dialog-heading">
+            <div>
+                <span class="eyebrow">FRESHLY MADE</span>
+                <h2>Your Order</h2>
+            </div>
+
+            <form method="dialog">
+                <button class="close" aria-label="Close order">×</button>
+            </form>
+        </div>
+
+        <div id="cart-items"></div>
+
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Order Total</span>
+                <strong id="cart-total">₹0</strong>
+            </div>
+
+            <p>This is a simulated order. No payment is collected.</p>
+
+            <button class="primary" id="place-order">
+                Place Demo Order
+            </button>
+        </div>
+    </dialog>
+
+    <dialog id="receipt-dialog">
+        <div class="receipt">
+            <div class="success-mark">✓</div>
+            <span class="eyebrow">LOOKING DELICIOUS!</span>
+            <h2>Order Confirmed.</h2>
+            <p>Your demo burger order has been created.</p>
+
+            <div id="receipt-content"></div>
+
+            <p class="receipt-note">
+                Simulation only. No actual order or payment was processed.
+            </p>
+
+            <button id="new-order" class="primary">
+                Build Another Burger
+            </button>
+        </div>
+    </dialog>
+
+    <div id="toast" role="status" aria-live="polite"></div>
+
+    <footer>
+        <span>Made for burger lovers.</span>
+        <span>Developed by Saloni Nathani</span>
+    </footer>
+</body>
+</html>
